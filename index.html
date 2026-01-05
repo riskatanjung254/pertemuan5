@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengantar JavaScript</title>
+</head>
+<body onload="alert('Selamat Datang di Kelas Desain Web Lanjutan')">
+    <h5>Event Handler</h5>
+    <textarea onkeyup="document.getElementById('counter').innerText=this.value.length" cols="30" rows="10"></textarea><br>
+    <p>Panjang Karakter : <span id="counter">0</span></p>
+    <hr>
+    <a href="#" onclick="alert('Ini contoh penerapan inline js')">Klik Di Sini</a>
+    <script>
+        // Menampilkan hasil dalam bentuk console / debugging
+        console.log('Pengantar JavaScript');
+        // Menampilkan hasil langsung ke browser
+        document.write("Ini hasil yang ditampilkan dari documentwrite");
+    </script>
+    
+</body>
+<script src="script.js"></script>
+</html>
